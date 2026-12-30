@@ -1,0 +1,16 @@
+# Installed packages
+node_modules/
+
+# Build output
+dist/
+.next/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Test reports, logs and system files
+coverage/
+*.log
+.DS_Store
